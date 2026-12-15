@@ -1,0 +1,16 @@
+
+{
+  "@@locale": "ar",
+  "personalizeTitle": "خصص تجربتك",
+  "personalizeDescription": "اختر المظهر واللغة المفضلين لديك للبدء بتجربة مريحة ومخصصة تناسب أسلوبك.",
+  "language": "اللغة",
+  "english": "الإنجليزية",
+  "arabic": "العربية",
+  "theme": "المظهر",
+  "getStarted": "هيا نبدأ",
+  "profile": "الملف الشخصي",
+  "darkMode": "الوضع الداكن",
+  "lightMode": "الوضع النهاري",
+  "logout": "تسجيل الخروج"
+
+}
