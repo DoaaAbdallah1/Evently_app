@@ -24,9 +24,8 @@ class ProfileHeader extends StatelessWidget {
         Text(
           'email@example.com',
           style: context.textTheme.bodyMedium?.copyWith(
-            color: context.isDarkMode
-                ? context.colorScheme.onSecondary
-                : AppColors.lightSecondaryText,
+            color:context.colorScheme.onSecondary
+                ,
           ),
         ),
       ],

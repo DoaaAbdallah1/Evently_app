@@ -16,7 +16,6 @@ class ProfilePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colorScheme = context.colorScheme;
-    final themeMode = context.watch<ThemeProvider>().themeMode;
 
     return Scaffold(
       appBar: AppBar(title: Text(context.l10n.profile), centerTitle: true),
@@ -32,9 +31,9 @@ class ProfilePage extends StatelessWidget {
               SizedBox(height: context.width * 0.08),
 
               ProfileSettingTile(
-                title:context.isDarkMode? context.l10n.darkMode:context.l10n.lightMode,
+                title: context.l10n.darkMode,
                 child: Switch(
-                  value: themeMode == ThemeMode.dark,
+                  value: Theme.of(context).brightness == Brightness.dark,
                   materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
                   onChanged: (value) {
                     context.read<ThemeProvider>().changeTheme(

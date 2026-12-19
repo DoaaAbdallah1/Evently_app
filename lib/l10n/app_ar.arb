@@ -1,4 +1,3 @@
-
 {
   "@@locale": "ar",
   "personalizeTitle": "خصص تجربتك",
@@ -11,6 +10,33 @@
   "profile": "الملف الشخصي",
   "darkMode": "الوضع الداكن",
   "lightMode": "الوضع النهاري",
-  "logout": "تسجيل الخروج"
+  "logout": "تسجيل الخروج",
+
+  "login": "تسجيل الدخول",
+  "loginToYourAccount": "سجل الدخول إلى حسابك",
+  "createYourAccount": "أنشئ حسابك",
+  "enterYourEmail": "أدخل بريدك الإلكتروني",
+  "enterYourName": "أدخل اسمك",
+  "enterYourPassword": "أدخل كلمة المرور",
+  "confirmYourPassword": "أكد كلمة المرور",
+  "forgotPassword": "هل نسيت كلمة المرور؟",
+  "forgotPasswordTitle":"نسيت كلمة المرور",
+  "resetPassword": "إعادة تعيين كلمة المرور",
+  "signUp": "إنشاء حساب",
+  "dontHaveAccount": "ليس لديك حساب؟",
+  "alreadyHaveAccount": "لديك حساب بالفعل؟",
+  "or": "أو",
+  "loginWithGoogle": "تسجيل الدخول باستخدام Google",
+  "signUpWithGoogle": "إنشاء حساب باستخدام Google",
+   "pleaseEnterYourEmail": "يرجى إدخال البريد الإلكتروني",
+  "pleaseEnterValidEmail": "يرجى إدخال بريد إلكتروني صحيح",
+  "pleaseEnterYourPassword": "يرجى إدخال كلمة المرور",
+  "passwordATLeast8Characters": "يجب ألا تقل كلمة المرور عن 8 أحرف",
+    "pleaseEnterYourName": "يرجى إدخال الاسم",
+  "pleaseConfirmYourPassword": "يرجى تأكيد كلمة المرور",
+  "passwordsDoNotMatch": "كلمتا المرور غير متطابقتين",
+   "home": "الرئيسية",
+  "favorite": "المفضلة",
+  "profile": "الملف الشخصي"
 
 }

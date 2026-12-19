@@ -14,7 +14,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get personalizeDescription =>
-      'Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style.';
+      'Choose your preferred theme and language to get started with a comfortable experience tailored to your style.';
 
   @override
   String get language => 'Language';
@@ -29,7 +29,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theme => 'Theme';
 
   @override
-  String get getStarted => 'Let\'s start';
+  String get getStarted => 'Get Started';
 
   @override
   String get profile => 'Profile';
@@ -42,4 +42,80 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get logout => 'Logout';
+
+  @override
+  String get login => 'Login';
+
+  @override
+  String get loginToYourAccount => 'Login to your account';
+
+  @override
+  String get createYourAccount => 'Create your account';
+
+  @override
+  String get enterYourEmail => 'Enter your email';
+
+  @override
+  String get enterYourName => 'Enter your name';
+
+  @override
+  String get enterYourPassword => 'Enter your password';
+
+  @override
+  String get confirmYourPassword => 'Confirm your password';
+
+  @override
+  String get forgotPassword => 'Forgot Password?';
+
+  @override
+  String get forgotPasswordTitle => 'Forgot Password';
+
+  @override
+  String get resetPassword => 'Reset Password';
+
+  @override
+  String get signUp => 'Sign Up';
+
+  @override
+  String get dontHaveAccount => 'Don\'t have an account?';
+
+  @override
+  String get alreadyHaveAccount => 'Already have an account?';
+
+  @override
+  String get or => 'Or';
+
+  @override
+  String get loginWithGoogle => 'Login with Google';
+
+  @override
+  String get signUpWithGoogle => 'Sign up with Google';
+
+  @override
+  String get pleaseEnterYourEmail => 'Please enter your email';
+
+  @override
+  String get pleaseEnterValidEmail => 'Please enter a valid email';
+
+  @override
+  String get pleaseEnterYourPassword => 'Please enter your password';
+
+  @override
+  String get passwordATLeast8Characters =>
+      'Password must be at least 8 characters';
+
+  @override
+  String get pleaseEnterYourName => 'Please enter your name';
+
+  @override
+  String get pleaseConfirmYourPassword => 'Please confirm your password';
+
+  @override
+  String get passwordsDoNotMatch => 'Passwords do not match';
+
+  @override
+  String get home => 'Home';
+
+  @override
+  String get favorite => 'Favorite';
 }

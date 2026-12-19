@@ -71,7 +71,7 @@ class IntroPage extends StatelessWidget {
                     children: [
                       Text(
                         context.l10n.language,
-                        style: context.textTheme.headlineMedium,
+                        style: context.textTheme.headlineMedium!.copyWith(color: context.isDarkMode ? colorScheme.onPrimary : colorScheme.primary),
                       ),
                       const Spacer(),
 
@@ -103,7 +103,7 @@ class IntroPage extends StatelessWidget {
                     children: [
                       Text(
                         context.l10n.theme,
-                        style: context.textTheme.headlineMedium,
+                        style: context.textTheme.headlineMedium!.copyWith(color: context.isDarkMode ? colorScheme.onPrimary : colorScheme.primary),
                       ),
                       const Spacer(),
 
@@ -135,7 +135,7 @@ class IntroPage extends StatelessWidget {
 
                   TextButton(
                     onPressed: () {
-                      Navigator.pushReplacementNamed(context, AppRoutes.home);
+                      Navigator.pushReplacementNamed(context, AppRoutes.login);
                     },
                     child: Text(context.l10n.getStarted),
                   ),

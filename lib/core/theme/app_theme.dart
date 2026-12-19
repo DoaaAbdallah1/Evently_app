@@ -13,7 +13,7 @@ abstract class AppTheme {
       onPrimary: AppColors.white,
 
       secondary: AppColors.white,
-      onSecondary: AppColors.lightMainText,
+      onSecondary: AppColors.lightSecondaryText,
 
       tertiary: AppColors.success,
       onTertiary: AppColors.white,
@@ -105,11 +105,7 @@ abstract class AppTheme {
         scrolledUnderElevation: 0,
         surfaceTintColor: Colors.transparent,
 
-        titleTextStyle: TextStyle(
-          color: colorScheme.onSurface,
-          fontSize: 20,
-          fontWeight: FontWeight.bold,
-        ),
+        titleTextStyle: AppTextStyle.medium18,
 
         iconTheme: IconThemeData(color: colorScheme.onSurface),
 
@@ -125,6 +121,26 @@ abstract class AppTheme {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
           ),
+        ),
+      ),
+
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          padding: const EdgeInsets.all(16),
+          minimumSize: const Size(double.infinity, 48),
+
+          backgroundColor: colorScheme.secondary,
+          foregroundColor: colorScheme.primary,
+
+          textStyle: AppTextStyle.medium16,
+
+          side: BorderSide(color: colorScheme.outline, width: 1.5),
+
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+          ),
+
+          elevation: 0,
         ),
       ),
 
@@ -171,6 +187,18 @@ abstract class AppTheme {
           borderRadius: BorderRadius.circular(12),
           borderSide: BorderSide(color: colorScheme.primary, width: 1.5),
         ),
+      ),
+      // Bottom Navigation Bar Theme
+      bottomNavigationBarTheme: BottomNavigationBarThemeData(
+        backgroundColor: colorScheme.surface,
+        selectedItemColor: colorScheme.primary,
+        unselectedItemColor: colorScheme.onSurface.withValues(alpha: 0.5),
+        selectedLabelStyle: AppTextStyle.medium12,
+        unselectedLabelStyle: AppTextStyle.regular12,
+        type: BottomNavigationBarType.fixed,
+        elevation: 8,
+        showSelectedLabels: true,
+        showUnselectedLabels: true,
       ),
     );
   }
