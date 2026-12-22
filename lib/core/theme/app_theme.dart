@@ -192,7 +192,7 @@ abstract class AppTheme {
       bottomNavigationBarTheme: BottomNavigationBarThemeData(
         backgroundColor: colorScheme.surface,
         selectedItemColor: colorScheme.primary,
-        unselectedItemColor: colorScheme.onSurface.withValues(alpha: 0.5),
+        unselectedItemColor: AppColors.disabled,
         selectedLabelStyle: AppTextStyle.medium12,
         unselectedLabelStyle: AppTextStyle.regular12,
         type: BottomNavigationBarType.fixed,

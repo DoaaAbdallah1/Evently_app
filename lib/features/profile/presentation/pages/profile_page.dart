@@ -1,3 +1,4 @@
+
 import 'package:evently_app/core/extensions/context_extension.dart';
 import 'package:evently_app/core/providers/locale_provider.dart';
 import 'package:evently_app/core/providers/theme_provider.dart';
@@ -11,14 +12,25 @@ import 'package:iconsax/iconsax.dart';
 class ProfilePage extends StatelessWidget {
   final VoidCallback onLogout;
 
-  const ProfilePage({super.key, required this.onLogout});
+  const ProfilePage({
+    super.key,
+    required this.onLogout,
+  });
 
   @override
   Widget build(BuildContext context) {
     final colorScheme = context.colorScheme;
+    final selectedTheme = context.watch<ThemeProvider>().themeMode;
+
+    final isDarkMode = selectedTheme == ThemeMode.dark ||
+        (selectedTheme == ThemeMode.system &&
+            Theme.of(context).brightness == Brightness.dark);
 
     return Scaffold(
-      appBar: AppBar(title: Text(context.l10n.profile), centerTitle: true),
+      appBar: AppBar(
+        title: Text(context.l10n.profile),
+        centerTitle: true,
+      ),
       body: SafeArea(
         child: SingleChildScrollView(
           padding: EdgeInsets.all(context.width * 0.05),
@@ -30,11 +42,13 @@ class ProfilePage extends StatelessWidget {
 
               SizedBox(height: context.width * 0.08),
 
+              // Theme setting
               ProfileSettingTile(
                 title: context.l10n.darkMode,
                 child: Switch(
-                  value: Theme.of(context).brightness == Brightness.dark,
-                  materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                  value: isDarkMode,
+                  materialTapTargetSize:
+                      MaterialTapTargetSize.shrinkWrap,
                   onChanged: (value) {
                     context.read<ThemeProvider>().changeTheme(
                       value ? ThemeMode.dark : ThemeMode.light,
@@ -45,23 +59,28 @@ class ProfilePage extends StatelessWidget {
 
               SizedBox(height: context.width * 0.03),
 
+              // Language setting
               ProfileSettingTile(
                 title: context.l10n.language,
                 onTap: () => _showLanguageBottomSheet(context),
                 child: Icon(
-                  context.isRTL ? Iconsax.arrow_left_2 : Iconsax.arrow_right_3,
+                  context.isRTL
+                      ? Iconsax.arrow_left_2
+                      : Iconsax.arrow_right_3,
                   color: colorScheme.primary,
                 ),
               ),
 
               SizedBox(height: context.width * 0.03),
 
+              // Logout
               ProfileSettingTile(
                 title: context.l10n.logout,
                 onTap: onLogout,
                 child: Icon(
-                  context.isRTL ? Iconsax.logout: Iconsax.logout_1,
-                
+                  context.isRTL
+                      ? Iconsax.logout
+                      : Iconsax.logout_1,
                   color: colorScheme.error,
                 ),
               ),
@@ -78,7 +97,8 @@ class ProfilePage extends StatelessWidget {
       builder: (bottomSheetContext) {
         return Consumer<LocaleProvider>(
           builder: (context, provider, child) {
-            final selectedLanguage = provider.locale.languageCode;
+            final selectedLanguage =
+                Localizations.localeOf(context).languageCode;
 
             return Padding(
               padding: EdgeInsets.all(context.width * 0.05),

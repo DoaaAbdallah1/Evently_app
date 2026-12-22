@@ -8,11 +8,35 @@ import 'package:evently_app/features/intro/presentation/widgets/language_selecto
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-class IntroPage extends StatelessWidget {
+class IntroPage extends StatefulWidget {
   const IntroPage({super.key});
 
   @override
+  State<IntroPage> createState() => _IntroPageState();
+}
+
+class _IntroPageState extends State<IntroPage> {
+
+
+  // 2. Called once when the State object is created.
+  @override
+  void initState() {
+    super.initState();
+    print("InitState called");
+    
+  }
+
+  // 3. Called after initState and when dependencies change.
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+
+    print("Did change dependencies called");
+  }
+
+  @override
   Widget build(BuildContext context) {
+    print("Build called");
     final colorScheme = context.colorScheme;
     final selectedTheme = context.watch<ThemeProvider>().themeMode;
 
@@ -25,10 +49,7 @@ class IntroPage extends StatelessWidget {
         selectedTheme == ThemeMode.light ||
         (selectedTheme == ThemeMode.system &&
             MediaQuery.platformBrightnessOf(context) == Brightness.light);
-    final selectedLanguage = context
-        .watch<LocaleProvider>()
-        .locale
-        .languageCode;
+    final selectedLanguage = Localizations.localeOf(context).languageCode;
 
     return Scaffold(
       appBar: AppBar(
@@ -71,7 +92,11 @@ class IntroPage extends StatelessWidget {
                     children: [
                       Text(
                         context.l10n.language,
-                        style: context.textTheme.headlineMedium!.copyWith(color: context.isDarkMode ? colorScheme.onPrimary : colorScheme.primary),
+                        style: context.textTheme.headlineMedium!.copyWith(
+                          color: context.isDarkMode
+                              ? colorScheme.onPrimary
+                              : colorScheme.primary,
+                        ),
                       ),
                       const Spacer(),
 
@@ -103,7 +128,11 @@ class IntroPage extends StatelessWidget {
                     children: [
                       Text(
                         context.l10n.theme,
-                        style: context.textTheme.headlineMedium!.copyWith(color: context.isDarkMode ? colorScheme.onPrimary : colorScheme.primary),
+                        style: context.textTheme.headlineMedium!.copyWith(
+                          color: context.isDarkMode
+                              ? colorScheme.onPrimary
+                              : colorScheme.primary,
+                        ),
                       ),
                       const Spacer(),
 
