@@ -4,4 +4,7 @@ abstract class AppAssets {
   static const String profileImg = 'assets/images/profile_img.png';
   static const String googleIcon = 'assets/images/google_icon.png';
   static const String changeSettingPassword = 'assets/images/change-setting.png';
+
+  static const String birthdayImgDark = 'assets/images/Birthday_img_dark.png';
+  static const String birthdayImg = 'assets/images/Birthday_img.png';
 }

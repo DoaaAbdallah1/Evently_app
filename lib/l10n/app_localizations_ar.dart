@@ -117,4 +117,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get favorite => 'المفضلة';
+
+  @override
+  String get searchHint => 'ابحث عن حدث';
+
+  @override
+  String get welcome => 'مرحبا بك';
 }

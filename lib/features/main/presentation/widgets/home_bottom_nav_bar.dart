@@ -16,6 +16,9 @@ class HomeBottomNavBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return BottomNavigationBar(
       currentIndex: currentIndex,
+      backgroundColor: context.isDarkMode
+          ? context.colorScheme.surface
+          : context.colorScheme.secondary,
       onTap: onTap,
       items: [
         BottomNavigationBarItem(

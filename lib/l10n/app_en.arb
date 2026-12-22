@@ -37,7 +37,9 @@
   "passwordsDoNotMatch": "Passwords do not match",
    "home": "Home",
   "favorite": "Favorite",
-  "profile": "Profile"
+  "profile": "Profile",
+  "searchHint": "Search for event",
+  "welcome": "Welcome Back"
   
 
 

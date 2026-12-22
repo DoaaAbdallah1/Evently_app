@@ -90,7 +90,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   hintText: context.l10n.enterYourEmail,
                   keyboardType: TextInputType.emailAddress,
                   textInputAction: TextInputAction.next,
-                  prefixIcon: const Icon(
+                  prefixIcon:  Icon(
                     Iconsax.sms,
                     color: AppColors.disabled,
                   ),
@@ -114,7 +114,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   hintText: context.l10n.enterYourPassword,
                   isPassword: true,
                   textInputAction: TextInputAction.next,
-                  prefixIcon: const Icon(
+                  prefixIcon:  Icon(
                     Iconsax.lock,
                     color: AppColors.disabled,
                   ),
@@ -138,7 +138,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   hintText: context.l10n.confirmYourPassword,
                   isPassword: true,
                   textInputAction: TextInputAction.done,
-                  prefixIcon: const Icon(
+                  prefixIcon:  Icon(
                     Iconsax.lock,
                     color: AppColors.disabled,
                   ),

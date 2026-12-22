@@ -61,6 +61,8 @@ flutter:
     - assets/images/logo/
     - assets/images/
     - assets/fonts/Poppins/
+    - assets/images/categories/light/
+    - assets/images/categories/dark/
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

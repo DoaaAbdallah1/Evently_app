@@ -37,6 +37,8 @@
   "passwordsDoNotMatch": "كلمتا المرور غير متطابقتين",
    "home": "الرئيسية",
   "favorite": "المفضلة",
-  "profile": "الملف الشخصي"
+  "profile": "الملف الشخصي",
+  "searchHint": "ابحث عن حدث",
+  "welcome": "مرحبا بك"
 
 }
