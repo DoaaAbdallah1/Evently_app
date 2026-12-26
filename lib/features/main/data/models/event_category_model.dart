@@ -2,7 +2,7 @@
 import 'package:flutter/material.dart';
 
 class EventCategoryModel {
-  final String id;
+  final int id;
   final String nameAr;
   final String nameEn;
   final IconData icon;

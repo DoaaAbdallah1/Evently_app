@@ -1,4 +1,5 @@
 import 'package:evently_app/core/extensions/context_extension.dart';
+import 'package:evently_app/core/routes/app_router.dart';
 import 'package:evently_app/features/main/tabs/favorite/presentation/screen/favorite_screen.dart';
 import 'package:evently_app/features/main/tabs/home/presentation/screen/home_tab_screen.dart';
 import 'package:flutter/material.dart';
@@ -40,10 +41,18 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       floatingActionButton: Container(
         decoration: BoxDecoration(
-          boxShadow: [BoxShadow(offset: Offset(0, 4),blurRadius: 12,color: context.colorScheme.primary.withAlpha(80))]
+          boxShadow: [
+            BoxShadow(
+              offset: Offset(0, 4),
+              blurRadius: 12,
+              color: context.colorScheme.primary.withAlpha(80),
+            ),
+          ],
         ),
         child: FloatingActionButton(
-          onPressed: () {},
+          onPressed: () {
+            Navigator.of(context).pushNamed(AppRoutes.createEvent);
+          },
           shape: RoundedRectangleBorder(borderRadius: .circular(50)),
           child: Icon(Iconsax.add),
         ),

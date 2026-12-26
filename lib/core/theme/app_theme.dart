@@ -105,7 +105,7 @@ abstract class AppTheme {
         scrolledUnderElevation: 0,
         surfaceTintColor: Colors.transparent,
 
-        titleTextStyle: AppTextStyle.medium18,
+        titleTextStyle: AppTextStyle.medium18.copyWith(color: colorScheme.onSurface),
 
         iconTheme: IconThemeData(color: colorScheme.onSurface),
 

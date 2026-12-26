@@ -16,14 +16,11 @@ class IntroPage extends StatefulWidget {
 }
 
 class _IntroPageState extends State<IntroPage> {
-
-
   // 2. Called once when the State object is created.
   @override
   void initState() {
     super.initState();
     print("InitState called");
-    
   }
 
   // 3. Called after initState and when dependencies change.

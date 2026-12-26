@@ -39,7 +39,17 @@
   "favorite": "Favorite",
   "profile": "Profile",
   "searchHint": "Search for event",
-  "welcome": "Welcome Back"
+  "welcome": "Welcome Back",
+   "addEvent": "Add Event",
+  "title": "Title",
+  "eventTitle": "Event Title",
+  "description": "Description",
+  "eventDescription": "Event Description...",
+  "eventDate": "Event Date",
+  "chooseDate": "Choose Date",
+  "eventTime": "Event Time",
+  "chooseTime": "Choose Time",
+  "fieldRequired": "This field is required"
   
 
 

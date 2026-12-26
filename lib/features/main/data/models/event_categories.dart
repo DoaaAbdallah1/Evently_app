@@ -8,13 +8,13 @@ class EventCategories {
 
   static const List<EventCategoryModel> categories = [
     EventCategoryModel(
-      id: 'all',
+      id: 0,
       nameAr: 'الكل',
       nameEn: 'All',
       icon: Iconsax.category,
       ),
     EventCategoryModel(
-      id: 'birthday',
+      id: 1,
       nameAr: 'عيد ميلاد',
       nameEn: 'Birthday',
       icon: Iconsax.cake,
@@ -22,7 +22,7 @@ class EventCategories {
       darkImage: 'assets/images/categories/dark/birthday.png',
     ),
     EventCategoryModel(
-      id: 'sport',
+      id: 2,
       nameAr: 'رياضة',
       nameEn: 'Sport',
       icon: Iconsax.weight,
@@ -30,7 +30,7 @@ class EventCategories {
       darkImage: 'assets/images/categories/dark/sport.png',
     ),
     EventCategoryModel(
-      id: 'meeting',
+      id: 3,
       nameAr: 'اجتماع',
       nameEn: 'Meeting',
       icon: Iconsax.people,
@@ -38,7 +38,7 @@ class EventCategories {
       darkImage: 'assets/images/categories/dark/meeting.png',
     ),
     EventCategoryModel(
-      id: 'exhibition',
+      id: 4,
       nameAr: 'معرض',
       nameEn: 'Exhibition',
       icon: Iconsax.gallery,
@@ -46,7 +46,7 @@ class EventCategories {
       darkImage: 'assets/images/categories/dark/exhibition.png',
     ),
     EventCategoryModel(
-      id: 'book_club',
+      id: 5,
       nameAr: 'نادي الكتاب',
       nameEn: 'Book Club',
       icon: Iconsax.book_1,

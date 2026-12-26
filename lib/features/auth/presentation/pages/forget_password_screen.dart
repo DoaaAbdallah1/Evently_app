@@ -1,6 +1,7 @@
 import 'package:evently_app/core/constants/app_assets.dart';
 import 'package:evently_app/core/extensions/context_extension.dart';
 import 'package:evently_app/core/theme/app_colors.dart';
+import 'package:evently_app/core/widgets/custom_app_bar.dart';
 import 'package:evently_app/core/widgets/custom_text_form_field.dart';
 import 'package:evently_app/features/auth/presentation/widgets/auth_header.dart';
 import 'package:flutter/material.dart';
@@ -33,26 +34,9 @@ class _ForgetPasswordScreenState extends State<ForgetPasswordScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text(context.l10n.forgotPasswordTitle),
-        leading: Padding(
-          padding: const EdgeInsets.all(8),
-          child: OutlinedButton(
-            onPressed: () => Navigator.maybePop(context),
-            style: OutlinedButton.styleFrom(
-              padding: EdgeInsets.zero,
-              minimumSize: Size.zero,
-              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-              backgroundColor: Theme.of(context).colorScheme.secondary,
-              foregroundColor: Theme.of(context).colorScheme.onSurface,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(12),
-              ),
-            ),
-            child: const Icon(Iconsax.arrow_left_2),
-          ),
-        ),
-      ),
+      appBar: CustomAppBar(
+    title: context.l10n.forgotPasswordTitle,
+  ),
       body: SafeArea(
         child: SingleChildScrollView(
           padding: EdgeInsets.all(context.width * 0.05),

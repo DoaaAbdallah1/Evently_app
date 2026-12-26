@@ -39,6 +39,17 @@
   "favorite": "المفضلة",
   "profile": "الملف الشخصي",
   "searchHint": "ابحث عن حدث",
-  "welcome": "مرحبا بك"
+  "welcome": "مرحبا بك",
+    "addEvent": "إضافة حدث",
+  "title": "العنوان",
+  "eventTitle": "عنوان الحدث",
+  "description": "الوصف",
+  "eventDescription": "وصف الحدث...",
+  "eventDate": "تاريخ الحدث",
+  "chooseDate": "اختر التاريخ",
+  "eventTime": "وقت الحدث",
+  "chooseTime": "اختر الوقت",
+  "fieldRequired": "هذا الحقل مطلوب"
+
 
 }
